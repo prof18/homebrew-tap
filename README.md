@@ -6,6 +6,7 @@ Homebrew formulae for my tools.
 brew install prof18/tap/regesto
 brew install prof18/tap/pcenter
 brew install prof18/tap/claudup
+brew install prof18/tap/sigillum
 ```
 
 ## regesto
@@ -35,6 +36,16 @@ Keeps one Claude Code Remote Control bridge running per project on an always-on 
 supervised by its own LaunchAgent. [github.com/prof18/claudup](https://github.com/prof18/claudup)
 
 Release binaries, for the same reason as above. macOS only.
+
+## sigillum
+
+Makes coding agents (Claude Code, Codex and Pi) capture the real running app and show you the
+proof, in the agent's chat or in a Telegram topic per project, and routes your replies back.
+[github.com/prof18/sigillum](https://github.com/prof18/sigillum)
+
+The formula installs the notarized release: the CLI and the `SigillumCapture.app` helper it uses
+for desktop captures. macOS 15 or later, and it pulls in `ffmpeg`. There is no update workflow
+for it yet: each release updates this formula by hand.
 
 ## How this stays current
 
