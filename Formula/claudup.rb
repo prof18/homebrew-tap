@@ -8,18 +8,18 @@
 class Claudup < Formula
   desc "Keep one Claude Code Remote Control bridge running per project"
   homepage "https://github.com/prof18/claudup"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/prof18/claudup/releases/download/v0.1.0/claudup_v0.1.0_darwin_arm64.tar.gz"
-      sha256 "95de069204bae6b6a13f6323b3185ad3e2208ce655bb3bf60c0e03d48881e703"
+      url "https://github.com/prof18/claudup/releases/download/v0.1.1/claudup_v0.1.1_darwin_arm64.tar.gz"
+      sha256 "6137f31fee02ccfd25da627a7b799aade22b9bc611068fb061857e94700e19d1"
     else
-      url "https://github.com/prof18/claudup/releases/download/v0.1.0/claudup_v0.1.0_darwin_amd64.tar.gz"
-      sha256 "9052a19749b2544fdbb829898920c9bd9a79f80dde6cb822e25d38ae0a0f5e7e"
+      url "https://github.com/prof18/claudup/releases/download/v0.1.1/claudup_v0.1.1_darwin_amd64.tar.gz"
+      sha256 "adf7d80b72f0eb9040e5244dcd374762ac7df9c144531d64484bfd66f2de778b"
     end
   end
 
