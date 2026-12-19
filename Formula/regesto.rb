@@ -6,26 +6,26 @@
 class Regesto < Formula
   desc "Knowledge base your coding agents consult before they act"
   homepage "https://github.com/prof18/regesto"
-  version "0.8.5"
+  version "0.8.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/prof18/regesto/releases/download/v0.8.5/regesto_v0.8.5_darwin_arm64.tar.gz"
-      sha256 "209e5f6e0c435c60c07985ae469f7a2e99146d525e09cac936a6ba4593110f52"
+      url "https://github.com/prof18/regesto/releases/download/v0.8.6/regesto_v0.8.6_darwin_arm64.tar.gz"
+      sha256 "174cfe3e836020c54f98c89a6285281cc3fca18dfb4fc045455b2b85ef1cb508"
     else
-      url "https://github.com/prof18/regesto/releases/download/v0.8.5/regesto_v0.8.5_darwin_amd64.tar.gz"
-      sha256 "070816728b372a796602b846eadb3869515f52d9fca3ee8bd21019bce46d38c3"
+      url "https://github.com/prof18/regesto/releases/download/v0.8.6/regesto_v0.8.6_darwin_amd64.tar.gz"
+      sha256 "41367e383c8aaf92a5ac9322e0973434d3f1996e1a17d232465c0632750749ec"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/prof18/regesto/releases/download/v0.8.5/regesto_v0.8.5_linux_arm64.tar.gz"
-      sha256 "241f78336b93da1f61305e8c9e7bdf0308303bbd226d9f7d0124ba9aa433d757"
+      url "https://github.com/prof18/regesto/releases/download/v0.8.6/regesto_v0.8.6_linux_arm64.tar.gz"
+      sha256 "8fb6559f8e21eb121e637195d26983fc3937b5a0eddec07ee9221316ca406e1a"
     else
-      url "https://github.com/prof18/regesto/releases/download/v0.8.5/regesto_v0.8.5_linux_amd64.tar.gz"
-      sha256 "c10883e9be19a9f5c21ea70827bf42d4b6642bbb5b4939a16de7a7e3dace2864"
+      url "https://github.com/prof18/regesto/releases/download/v0.8.6/regesto_v0.8.6_linux_amd64.tar.gz"
+      sha256 "a2cafd1d19d076e1a015aeeceabd8e12ae8db1d5556d2700a0cc308edefda1da"
     end
   end
 
